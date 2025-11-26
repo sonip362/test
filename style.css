@@ -1,0 +1,101 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F7F5F2; /* Ivory */
+    color: #1A1A1A; /* Royal Black */
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+}
+
+/* Smooth scroll for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Animation CSS */
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Toast Animation CSS */
+.toast {
+    transform: translateX(120%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.toast.show {
+    transform: translateX(0);
+}
+
+/* Back to Top Button CSS (Bug #8 - this is correct) */
+#backTop {
+    display: none; /* Hidden by default */
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 50;
+    background-color: #1A1A1A; /* royal-black */
+    color: #F7F5F2; /* ivory */
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+    line-height: 1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: opacity 0.3s, transform 0.3s;
+    opacity: 0;
+}
+
+#backTop:hover {
+    background-color: #333;
+}
+
+#backTop.show {
+    display: block;
+    opacity: 0.8;
+}
+
+/* Music Toggle Button */
+#music-toggle-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 50;
+    background-color: #1A1A1A; /* royal-black */
+    color: #F7F5F2; /* ivory */
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: opacity 0.3s, transform 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#music-toggle-btn:hover {
+    background-color: #333;
+}
+
+/* Back to collections button style */
+#back-to-collections-btn {
+    /* Aligns the button with the h2 in the text-center div */
+    display: inline-flex;
+}
